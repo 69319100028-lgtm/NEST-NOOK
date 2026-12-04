@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEST & NOOK | Home & Lifestyle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="#home" class="brand">
+        <img src="images/logo.png" alt="NEST & NOOK Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">NEST & NOOK</span>
+          <span class="brand-tagline">HOME & LIFESTYLE</span>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนูนำทาง">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <ul class="nav-list">
+          <li>
+            <a href="#home" class="nav-link active">
+              <img src="images/icon-home.png" alt="หน้าแรก" class="nav-icon">
+              <span>หน้าแรก</span>
+            </a>
+          </li>
+          <li>
+            <a href="#features" class="nav-link">
+              <img src="images/icon-features.png" alt="จุดเด่น" class="nav-icon">
+              <span>จุดเด่น</span>
+            </a>
+          </li>
+          <li>
+            <a href="#products" class="nav-link">
+              <img src="images/icon-products.png" alt="สินค้า" class="nav-icon">
+              <span>สินค้า</span>
+            </a>
+          </li>
+          <li>
+            <a href="#promotion" class="nav-link">
+              <img src="images/icon-promotion.png" alt="โปรโมชั่น" class="nav-icon">
+              <span>โปรโมชั่น</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="nav-link">
+              <img src="images/icon-contact.png" alt="ติดต่อเรา" class="nav-icon">
+              <span>ติดต่อเรา</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn" aria-label="เปิดตะกร้าสินค้า">
+        <span>ตะกร้า</span>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-subtitle">LIFESTYLE & HOME DECOR</span>
+        <h1 class="hero-title">เติมเต็มมุมโปรดให้บ้าน<br>อบอวลด้วยความผ่อนคลาย</h1>
+        <p class="hero-desc">
+          ผลิตภัณฑ์สร้างบรรยากาศภายในบ้านจาก NEST & NOOK ผสานกลิ่นหอมละมุนเป็นธรรมชาติเข้ากับดีไซน์มินิมอลเรียบง่าย เพื่อการพักผ่อนที่สมบูรณ์แบบในทุกวันของคุณ
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">เลือกชมสินค้า</a>
+          <a href="#promotion" class="btn btn-secondary">ดูเซ็ตโปรโมชั่น</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-image-wrapper">
+          <img src="images/banner.jpg" alt="NEST & NOOK Lifestyle and Home Decor" class="hero-banner">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features section-padding" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">WHY NEST & NOOK</span>
+        <h2 class="section-title">ความใส่ใจในทุกรายละเอียดของกลิ่นและดีไซน์</h2>
+        <p class="section-desc">ออกแบบมาเพื่อวัยทำงานและคนรักการแต่งบ้าน ที่มองหาความสงบเรียบง่ายในพื้นที่ส่วนตัว</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <img src="images/icon-home.png" alt="กลิ่นหอมผ่อนคลาย">
+          </div>
+          <h3>กลิ่นหอมละมุนสร้างบรรยากาศ</h3>
+          <p>คัดสรรหัวน้ำหอมที่ให้ความรู้สึกสงบ อบอุ่น ไม่ฉุนแสบจมูก ช่วยลดความเหนื่อยล้าหลังเลิกงาน</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <img src="images/icon-features.png" alt="วัตถุดิบอ่อนโยน">
+          </div>
+          <h3>อ่อนโยนและเป็นมิตรต่อพื้นที่อยู่อาศัย</h3>
+          <p>กระจายกลิ่นได้สม่ำเสมอและยาวนาน ปลอดภัยสำหรับการจุดหรือวางไว้ในห้องนอนและห้องนั่งเล่น</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <img src="images/icon-products.png" alt="ดีไซน์เรียบง่าย">
+          </div>
+          <h3>ดีไซน์มินิมอลแต่งบ้านได้ทุกมุม</h3>
+          <p>บรรจุภัณฑ์โทนสีเอิร์ธโทนเรียบหรู เป็นของแต่งบ้านที่กลมกลืนกับเฟอร์นิเจอร์ไม้และผ้าลินินได้อย่างลงตัว</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products section-padding" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">OUR COLLECTION</span>
+        <h2 class="section-title">ผลิตภัณฑ์แนะนำ</h2>
+        <p class="section-desc">เลือกกลิ่นหอมและรูปแบบการใช้งานที่ตอบโจทย์ไลฟ์สไตล์ในมุมโปรดของคุณ</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="images/product-01.jpg" alt="Scented Candle 180 g">
+            <span class="product-badge">180 g</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta">กลิ่นหอมสร้างบรรยากาศ</div>
+            <h3 class="product-name">Scented Candle (เทียนหอม)</h3>
+            <p class="product-detail">เทียนหอมในถ้วยแก้วสีน้ำตาลอำพัน ให้แสงอุ่นนวลตาพร้อมกลิ่นหอมผ่อนคลาย เหมาะสำหรับจุดช่วงเวลาพักผ่อนยามค่ำคืน</p>
+            <div class="product-footer">
+              <div class="product-price">259 <span>บาท</span></div>
+              <button class="btn btn-primary add-to-cart-btn" data-id="candle-180" data-name="Scented Candle (180 g)" data-price="259">
+                เพิ่มลงตะกร้า
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="images/product-02.jpg" alt="Reed Diffuser 100 ml">
+            <span class="product-badge">100 ml</span>
+          </div>
+          <div class="product-body">
+            <div class="product-meta">เหมาะกับเวลาพักผ่อน</div>
+            <h3 class="product-name">Reed Diffuser (ก้านไม้หอม)</h3>
+            <p class="product-detail">ก้านไม้หอมปรับอากาศขวดแก้วใสฝาไม้ธรรมชาติ กระจายความหอมต่อเนื่องตลอดวันโดยไม่ต้องจุดไฟ</p>
+            <div class="product-footer">
+              <div class="product-price">399 <span>บาท</span></div>
+              <button class="btn btn-primary add-to-cart-btn" data-id="diffuser-100" data-name="Reed Diffuser (100 ml)" data-price="399">
+                เพิ่มลงตะกร้า
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotion Section -->
+  <section class="promotion section-padding" id="promotion">
+    <div class="container">
+      <div class="promo-box">
+        <div class="promo-media">
+          <img src="images/promotion.png" alt="Home Fragrance Set เทียนหอม + ก้านไม้หอม 599 บาท">
+        </div>
+        <div class="promo-content">
+          <div class="promo-label">
+            <img src="images/icon-promotion.png" alt="โปรโมชั่นพิเศษ">
+            <span>SPECIAL SET PROMOTION</span>
+          </div>
+          <h2 class="promo-title">Home Fragrance Set<br>เทียนหอม + ก้านไม้หอม</h2>
+          <p class="promo-desc">
+            ยกระดับบรรยากาศความหอมให้ครบทุกช่วงเวลา ทั้งความหอมต่อเนื่องจากก้านไม้หอม (100 ml) และแสงอบอุ่นจากเทียนหอม (180 g) ในเซ็ตเดียว
+          </p>
+          <div class="promo-price-wrap">
+            <span class="promo-old-price">ปกติ 658 บาท</span>
